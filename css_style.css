@@ -1,0 +1,169 @@
+/* css/style.css (Versión Renovada y Atractiva) */
+
+/* --- Configuración General y Fuentes --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f2f5; /* Un fondo suave para que las tarjetas resalten */
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* --- Título Principal --- */
+h2.main-title {
+    text-align: center;
+    font-size: 2.5em;
+    color: #1a253c;
+    margin-bottom: 40px;
+}
+
+/* --- Estructura de la Tabla Principal --- */
+table.main-table {
+    width: 100%;
+    max-width: 1400px; /* Evita que se estire demasiado en pantallas grandes */
+    margin: 0 auto;
+    border-collapse: separate; /* Clave para poder poner espacio entre las "tarjetas" */
+    border-spacing: 20px; /* Espacio entre cada tarjeta de producto */
+}
+
+/* --- Tarjeta de Producto (Celda de la Tabla) --- */
+.main-table td {
+    background-color: #ffffff; /* Fondo blanco para la tarjeta */
+    border-radius: 15px;       /* Bordes redondeados para un look moderno */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* Sombra suave para dar profundidad */
+    padding: 25px;
+    text-align: center;
+    vertical-align: top;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transición suave para el hover */
+}
+
+.main-table td:hover {
+    transform: translateY(-5px); /* Eleva la tarjeta al pasar el cursor */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* --- Contenido de la Tarjeta --- */
+.product-card h3 {
+    font-size: 1.2em;
+    color: #0d1b2a;
+    margin-top: 0;
+}
+
+.product-card p {
+    font-size: 0.9em;
+    color: #555;
+    line-height: 1.5;
+}
+
+.product-card .price {
+    font-size: 1.3em;
+    font-weight: 600;
+    color: #007bff;
+    margin: 15px 0;
+}
+
+/* --- Imágenes --- */
+img.producto {
+    max-width: 160px;
+    height: 160px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.thumbnails {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+img.mini {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 2px solid #eee;
+    border-radius: 8px;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+img.mini:hover {
+    transform: scale(1.1);
+    border-color: #007bff;
+}
+
+/* --- Calificación con Estrellas --- */
+.rating {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin: 20px 0;
+}
+
+img.estrella {
+    width: 28px;
+    height: 28px;
+}
+
+/* --- Sección de Comentarios (Botones y Formularios) --- */
+.toggle-comments-btn, .comment-form button {
+    background: linear-gradient(45deg, #007bff, #0056b3);
+    color: white;
+    font-weight: 600;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 8px rgba(0, 123, 255, 0.3);
+}
+
+.toggle-comments-btn:hover, .comment-form button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.4);
+}
+
+.comments-section {
+    display: none;
+    margin-top: 15px;
+    text-align: left;
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.comment-form input, .comment-form textarea {
+    width: calc(100% - 22px);
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-family: 'Poppins', sans-serif;
+}
+
+.comment-form input:focus, .comment-form textarea:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+/* --- Estilos para Calificación Interactiva --- */
+.rating-interactive .estrella {
+    cursor: pointer; /* Indica que las estrellas son clickables */
+    transition: transform 0.1s ease-in-out;
+}
+
+.rating-interactive .estrella:hover {
+    transform: scale(1.2); /* Efecto de zoom al pasar el cursor */
+}
+
+/* Mensaje de feedback para la calificación */
+.rating-feedback {
+    display: block;
+    height: 1.2em; /* Reserva espacio para que no "salte" la página */
+    margin-top: 5px;
+    font-size: 0.8em;
+    font-weight: 600;
+}
